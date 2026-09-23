@@ -17,5 +17,5 @@ links:
 draft: false
 ---
 <!--summary-->
-Led the mechanical isolation design for a hybrid rocket engine. Conducted hydrostatic testing and participated in successful hot-fire testing. My team was the first in Latin America to launch a hybrid rocket in an international competition.
+Assembled and integrated propellant valves and fluidic feed-system components for a hybrid rocket engine (N₂O/paraffin). Led the mechanical isolation design (O-ring sealing) of the thrust chamber assembly and applied and bonded the thermal protection layer. Conducted hydrostatic pressure testing and assisted propellant loading ahead of hot-fire. My team was the first in Latin America to launch a hybrid rocket in an international competition.
 <!--more-->
